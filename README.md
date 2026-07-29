@@ -1,2 +1,3 @@
 # fin-edge-app
-A financial tracker app created using Node and Express JS
+
+A personal finance tracker REST API built with Node.js, Express, and TypeScript.
